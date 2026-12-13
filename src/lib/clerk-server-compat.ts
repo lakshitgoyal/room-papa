@@ -1,5 +1,4 @@
 import { cookies } from 'next/headers';
-import { NextRequest, NextResponse } from 'next/server';
 
 const COOKIE_NAME = 'rp_auth_session';
 
@@ -72,19 +71,4 @@ export async function clerkClient() {
   };
 }
 
-export function createRouteMatcher(patterns: string[]) {
-  const regexes = patterns.map((p) => new RegExp(`^${p}$`));
-  return (req: NextRequest) => {
-    const pathname = req.nextUrl.pathname;
-    return regexes.some((re) => re.test(pathname));
-  };
-}
-
-export function clerkMiddleware(
-  handler?: (authObj: { protect: () => void }, req: NextRequest) => void | Response | Promise<void | Response>
-) {
-  void handler;
-  return function middleware() {
-    return NextResponse.next();
-  };
-}
+export { createRouteMatcher, clerkMiddleware } from './clerk-middleware-compat';
