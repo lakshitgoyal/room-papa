@@ -29,6 +29,11 @@ export async function sendRoleConfirmationEmail(email: string) {
     </div>
   `;
 
+  if (!process.env.EMAIL_HOST || !process.env.EMAIL_ADMIN) {
+    console.warn(`[Room Papa] Email service not configured — skipping role confirmation email for ${email}`);
+    return;
+  }
+
   try {
     await transporter.sendMail({
       from: email,

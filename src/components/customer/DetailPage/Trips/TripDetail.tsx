@@ -7,7 +7,7 @@
 // import { Trip } from '@/lib/mongodb/models/Trip';
 // import { BookingFormData } from '@/types';
 // import DummyReviews from './Reviews';
-// import { useUser } from '@clerk/nextjs';
+// import { useUser } from '@/lib/clerk-compat';
 
 // // --- Define Tax and Fee Constants for Trips ---
 // const SERVICE_FEE_TRIP = 15; // Example: $15 fixed service fee per trip booking

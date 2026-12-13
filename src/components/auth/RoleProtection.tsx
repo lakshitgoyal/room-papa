@@ -1,6 +1,6 @@
 'use client';
 
-import { useAuth, useClerk } from '@clerk/nextjs';
+import { useAuth, useClerk } from '@/lib/clerk-compat';
 import { useRouter, usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { UserRole } from '@/types';

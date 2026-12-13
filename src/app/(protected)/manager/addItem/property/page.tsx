@@ -3,7 +3,7 @@
 "use client";
 
 import { useForm, FormProvider } from 'react-hook-form';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/lib/clerk-compat';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';

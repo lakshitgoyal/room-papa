@@ -1,4 +1,4 @@
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { redirect } from 'next/navigation';
 import BookingsList from '@/components/booking/BookingsList';
 import { Suspense } from 'react';

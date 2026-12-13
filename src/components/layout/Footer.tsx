@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 /**
  * Compact, Professional, Single-Row Footer Component, including all data points for all users.
@@ -88,12 +89,12 @@ export function Footer() {
                             <ul className="space-y-1.5 list-none p-0">
                                 {section.links.map((link) => (
                                     <li key={link.name}>
-                                        <a 
+                                        <Link 
                                             href={link.href} 
                                             className={`${linkTextStyle} ${hoverColor} transition duration-300 block`}
                                         >
                                             {link.name}
-                                        </a>
+                                        </Link>
                                     </li>
                                 ))}
                             </ul>

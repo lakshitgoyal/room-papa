@@ -6,7 +6,7 @@ import { useRouter, useParams } from 'next/navigation';
 import { formatDistanceToNow } from 'date-fns';
 import { BookingFormData, TransportationType } from '@/types';
 import DummyReviews from './Reviews';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/lib/clerk-compat';
 import { Travelling } from '@/lib/mongodb/models/Travelling';
 
 // --- Define Tax and Fee Constants for Travelling ---

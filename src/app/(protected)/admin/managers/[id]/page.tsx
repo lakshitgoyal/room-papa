@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import { ManagerDetails } from '@/lib/mongodb/models/Components';
 import ManagerDetailsClientView from './ManagerDetailsClientView';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { getAllUserByClerkId } from '@/lib/mongodb/models/User';
 import { userRole } from '@/lib/data/auth';
 

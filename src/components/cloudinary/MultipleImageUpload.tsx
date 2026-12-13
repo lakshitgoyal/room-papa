@@ -1,6 +1,6 @@
 // components/MultipleImageUpload.tsx
 import React, { useState } from 'react';
-import { CldImage } from 'next-cloudinary';
+import { SafeCldImage as CldImage } from '@/components/cloudinary/SafeCldImage';
 import { Button } from '@/components/ui/button';
 import { Image } from '@/lib/mongodb/models/Components';
 

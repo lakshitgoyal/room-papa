@@ -2,7 +2,7 @@ import getClient from './client';
 import { Collection, Db } from 'mongodb';
 import { User } from './models/User';
 import { UserRole } from '@/types';
-import { clerkClient } from "@clerk/nextjs/server";
+import { clerkClient } from '@/lib/clerk-server-compat';
 
 const dbName = process.env.MONGODB_DB || 'travel-app';
 

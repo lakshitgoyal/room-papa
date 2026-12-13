@@ -2,7 +2,7 @@
 
 import { useForm, FormProvider } from 'react-hook-form';
 import { Trip } from '@/lib/mongodb/models/Trip';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/lib/clerk-compat';
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import TripForm from '@/components/AddItem/Trip/TripForm';

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { redirect } from 'next/navigation';
 import { getAllUploaderProperties } from '@/lib/mongodb/models/Property';
 import { getAllUploaderTrips } from '@/lib/mongodb/models/Trip';

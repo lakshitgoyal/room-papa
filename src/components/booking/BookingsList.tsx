@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import { Booking } from '@/lib/mongodb/models/Booking';
 import { getCountryFromCurrency } from '@/lib/currency';
-import { useUser } from "@clerk/nextjs";
+import { useUser } from '@/lib/clerk-compat';
 // import { Booking } from '@/lib/mongodb/models/Booking';
 
 

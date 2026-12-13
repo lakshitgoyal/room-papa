@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getAllUsersByRole, User } from '@/lib/mongodb/models/User';
 import ManagerUsersClientView from './ManagerUsersClientView';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { redirect } from 'next/navigation';
 import { userRole } from '@/lib/data/auth';
 

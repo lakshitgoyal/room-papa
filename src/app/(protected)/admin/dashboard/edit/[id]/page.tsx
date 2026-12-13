@@ -4,7 +4,7 @@ import { Property } from '@/lib/mongodb/models/Property';
 import { Trip } from '@/lib/mongodb/models/Trip';
 import { Travelling } from '@/lib/mongodb/models/Travelling';
 import ItemEditClientView from './ItemEditClientView';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { fetchCategoryData } from '@/lib/data/category';
 import { userRole } from '@/lib/data/auth';
 

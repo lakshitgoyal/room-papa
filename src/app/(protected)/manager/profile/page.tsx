@@ -1,7 +1,7 @@
 import { redirect } from 'next/navigation';
 import ProfileClientView from './ProfileClientView';
 import { getAuthenticatedUserProfile, userRole } from '@/lib/data/auth';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 
 
 export default async function ManagerProfilePage() {

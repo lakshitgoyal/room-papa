@@ -1,7 +1,7 @@
 
 import { Image as PropertyImage } from '@/lib/mongodb/models/Components';
 import { X } from 'lucide-react';
-import { CldImage } from 'next-cloudinary';
+import { SafeCldImage as CldImage } from '@/components/cloudinary/SafeCldImage';
 import { useEffect, useState } from 'react';
 
 export const ImageGalleryModal: React.FC<{ title: string; images: PropertyImage[]; onClose: () => void; }> = ({ title, images, onClose }) => {

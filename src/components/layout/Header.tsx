@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/tooltip"
 import {
   SignedIn, SignedOut, UserButton, useUser, useClerk
-} from '@clerk/nextjs';
+} from '@/lib/clerk-compat';
 import { QuestionMarkCircledIcon } from '@radix-ui/react-icons';
 import CurrencySwitcher from '../customer/HomePage/CurrencySwitcher';
 

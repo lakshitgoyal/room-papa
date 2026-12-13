@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { getBookingRepository } from '@/lib/booking-db';
 import { ObjectId } from 'mongodb';
 import { addPropertyReview } from '@/lib/mongodb/models/Property';

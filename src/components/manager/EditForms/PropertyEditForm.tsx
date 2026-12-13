@@ -16,7 +16,7 @@ import MultipleImageUpload from "@/components/cloudinary/MultipleImageUpload";
 import { Badge as UiBadge } from "@/components/ui/badge";
 import { X, Plus, Edit, Check, AlertCircle, Users, Baby, DollarSign, Home, MapPin, BedDouble, ListChecks, Image as ImageIcon, Utensils, CalendarDays, Sparkles, Wrench, ClipboardList, Bed, Tag } from "lucide-react";
 import { HikePricingByOccupancy } from "@/types/booking";
-import { CldImage } from "next-cloudinary";
+import { SafeCldImage as CldImage } from '@/components/cloudinary/SafeCldImage';
 import { DiscountedPricingByMealPlan, PricingByMealPlan, propertyAmenitiesArray, PropertyType, RoomCategory, RoomCategoryPricing } from "@/types/property";
 
 const generateId = () => Math.random().toString(36).substr(2, 9);

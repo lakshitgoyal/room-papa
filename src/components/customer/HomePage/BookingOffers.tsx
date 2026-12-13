@@ -1,6 +1,6 @@
 'use client'
 
-import { SignedIn, SignedOut, useClerk } from '@clerk/nextjs';
+import { SignedIn, SignedOut, useClerk } from '@/lib/clerk-compat';
 import Image from 'next/image';
 
 const BookingOffers = () => {

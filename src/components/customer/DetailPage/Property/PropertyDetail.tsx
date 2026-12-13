@@ -5,9 +5,9 @@ import {
     Coffee as CoffeeIconLucide, CheckCircle, Users as UsersIcon, CalendarOff,
     AlertTriangle, Bed, Utensils, UserCheck, Home, X, HelpCircle,
 } from 'lucide-react';
-import { CldImage } from 'next-cloudinary';
+import { SafeCldImage as CldImage } from '@/components/cloudinary/SafeCldImage';
 import { useRouter } from 'next/navigation';
-import { useUser, useClerk } from '@clerk/nextjs';
+import { useUser, useClerk } from '@/lib/clerk-compat';
 import { Property } from '@/lib/mongodb/models/Property';
 import { DisplayableRoomOffer, HikePricingByOccupancy } from '@/types/booking';
 import { Image as PropertyImage } from '@/lib/mongodb/models/Components';

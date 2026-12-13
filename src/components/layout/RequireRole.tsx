@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
-import { currentUser } from '@clerk/nextjs/server';
+import { currentUser } from '@/lib/clerk-server-compat';
 import { UserRole } from '@/types';
 
 interface RequireRoleProps {

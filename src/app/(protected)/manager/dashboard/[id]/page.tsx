@@ -5,7 +5,7 @@ import { Trip } from '@/lib/mongodb/models/Trip';
 import { Travelling } from '@/lib/mongodb/models/Travelling';
 import ItemDetailClientView from './ItemDetailClientView';
 import { fetchCategoryData } from '@/lib/data/category';
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { userRole } from '@/lib/data/auth';
 
 type FetchedItem = {

@@ -1,5 +1,5 @@
 
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { NextResponse } from 'next/server';
 import { saveUserRole } from '@/lib/mongodb';
 import { validateUser } from '@/lib/mongodb/models/User';

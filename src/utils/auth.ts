@@ -1,4 +1,4 @@
-import { clerkClient } from '@clerk/nextjs/server';
+import { clerkClient } from '@/lib/clerk-server-compat';
 import { UserRole } from '@/types';
 
 export async function setUserRole(userId: string, role: UserRole) {

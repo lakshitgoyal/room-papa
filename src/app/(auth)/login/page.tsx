@@ -1,7 +1,7 @@
 "use client"
 
 import React, { useEffect } from 'react';
-import { useClerk } from '@clerk/nextjs';
+import { useClerk } from '@/lib/clerk-compat';
 
 const LoginPage = () => {
   const { openSignIn } = useClerk();

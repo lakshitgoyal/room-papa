@@ -1,4 +1,4 @@
-import { auth } from '@clerk/nextjs/server';
+import { auth } from '@/lib/clerk-server-compat';
 import { getUsersCollection } from '@/lib/mongodb';
 import { User } from '@/lib/mongodb/models/User';
 

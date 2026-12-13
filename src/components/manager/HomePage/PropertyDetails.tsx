@@ -12,7 +12,7 @@ import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
 import { HikePricingByOccupancy } from '@/types/booking'; // Assuming types are used
 import MultipleImageUpload from '@/components/cloudinary/MultipleImageUpload';
-import { CldImage } from 'next-cloudinary';
+import { SafeCldImage as CldImage } from '@/components/cloudinary/SafeCldImage';
 import { DiscountedPricingByMealPlan, PricingByMealPlan, RoomCategory, RoomCategoryPricing } from '@/types/property';
 import { Checkbox } from '@/components/ui/checkbox';
 
